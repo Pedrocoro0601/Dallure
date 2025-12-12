@@ -175,4 +175,26 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     window.addEventListener('scroll', checkFooterReveal, { passive: true });
+
+    // ... Código anterior do Tilt ...
+
+    // --- LOGICA DO FLIP (VIRAR) ---
+    const cardFlipInner = document.getElementById('cardFlipInner');
+    
+    // Adiciona o evento de clique ao container principal
+    cardContainer.addEventListener('click', () => {
+        cardFlipInner.classList.toggle('is-flipped');
+    });
+
+    // Opcional: Se quiser que o cartão desvire automaticamente quando o mouse sair
+    /*
+    cardContainer.addEventListener('mouseleave', () => {
+        // Remove o flip se o mouse sair (opcional, remova os comentários se quiser esse comportamento)
+        // cardFlipInner.classList.remove('is-flipped');
+        
+        // Mantém a lógica original de resetar o tilt
+        cardContainer.style.animationPlayState = 'running';
+        handleLeave();
+    });
+    */
 });

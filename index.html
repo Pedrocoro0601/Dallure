@@ -77,40 +77,70 @@
 
             <!-- 3D Card Container -->
             <!-- Efeito de flutuar é CSS, efeito de Tilt é JS -->
-            <div class="relative w-[85vw] max-w-[500px] aspect-[1.7/1] md:w-[500px] md:h-[290px] perspective-container z-20 hero-card animate-float" id="cardContainer">
-                <div class="card-wrapper shadow-2xl" id="businessCard">
+            <div class="relative w-[85vw] max-w-[500px] aspect-[1.7/1] md:w-[500px] md:aspect-[1.58/1] perspective-container z-20 hero-card animate-float cursor-pointer" id="cardContainer">
+    
+    <div class="card-wrapper shadow-2xl" id="businessCard">
+        
+        <div id="cardFlipInner" class="relative w-full h-full transition-transform duration-700 preserve-3d">
+
+            <div class="card-face card-front absolute inset-0 w-full h-full overflow-hidden rounded-xl border border-white/10 backface-hidden">
+                
+                <div class="absolute inset-0 z-0 bg-black">
+                    <div class="w-full h-full bg-gradient-to-br from-gray-900 to-black opacity-80"></div>
+                    <img src="gif2.gif" alt="Texture" class="absolute inset-0 w-full h-full object-cover opacity-40 mix-blend-screen">
+                </div>
+
+                <div class="absolute inset-0 w-full h-full bg-gradient-to-br from-gray-800/20 via-transparent to-black/60 mix-blend-multiply pointer-events-none"></div>
+                <div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/stardust.png')] opacity-20 pointer-events-none"></div>
+                
+                <div class="absolute inset-2 md:inset-4 border border-gold-500/30 rounded-lg z-10 pointer-events-none flex flex-col items-center justify-center">
+                     <span class="text-gold-500/90 font-serif tracking-[0.2em] text-lg md:text-2xl drop-shadow-md font-bold"></span>
+                     <span class="text-white/50 text-[0.5rem] md:text-[0.6rem] tracking-[0.3em] mt-2 uppercase"></span>
+                </div>
+                
+                <div class="absolute top-1/2 left-4 md:left-8 -translate-y-1/2 w-8 h-10 md:w-12 md:h-16 border border-white/10 bg-white/5 rounded backdrop-blur-sm z-10"></div>
+                
+                <div class="glare"></div>
+            </div>
+
+            <div class="card-face card-back absolute inset-0 w-full h-full overflow-hidden rounded-xl border border-gold-500/20 backface-hidden rotate-y-180 bg-gold-600">
+                
+                <div class="absolute inset-0 z-0">
+                    <div class="absolute inset-0 bg-gradient-to-br from-gold-600/90 to-navy-900/90 z-10"></div>
+                    <img src="gifverso.gif" alt="Texture" class="absolute inset-0 w-full h-full object-cover opacity-30 mix-blend-overlay z-0">
+                </div>
+
+                <div class="relative z-20 w-full h-full p-4 md:p-8 flex flex-col justify-between text-white">
                     
-                    <div class="card-face card-front relative overflow-hidden rounded-xl border border-white/10">
-                        <!-- GIF / Imagem de fundo do cartão -->
-                        <div class="card-gif-container absolute inset-0 z-0 bg-black">
-                            <!-- Placeholder visual caso o GIF não carregue -->
-                            <div class="w-full h-full bg-gradient-to-br from-gray-900 to-black opacity-80"></div>
+                    <div class="flex flex-col">
+                        <div class="flex items-center mb-2 md:mb-4">
+                            <div class="w-8 h-px bg-white/50 mr-3"></div>
+                            <h3 class="font-serif text-lg md:text-xl font-bold"></h3>
+                        </div>
+                        <ul class="text-[0.55rem] md:text-[0.7rem] uppercase tracking-wider space-y-1 text-white/90 font-light border-l border-white/20 pl-3">
                             
-                            <!-- SEU GIF AQUI: Substitua o src pelo caminho do seu arquivo local -->
-                            <img src="gif2.gif" 
-     alt="Card Texture GIF" 
-     class="absolute inset-0 w-full h-full object-cover opacity-40 mix-blend-screen">
-                        </div>
-
-                        <!-- Camadas de acabamento e Texto -->
-                        <div class="absolute inset-0 w-full h-full bg-gradient-to-br from-gray-800/20 via-transparent to-black/60 mix-blend-multiply pointer-events-none"></div>
-                        <div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/stardust.png')] opacity-20 pointer-events-none"></div>
-                        
-                        <div class="absolute inset-2 md:inset-4 border border-gold-500/30 rounded-lg z-10 pointer-events-none flex flex-col items-center justify-center">
-                             <span class="text-gold-500/90 font-serif tracking-[0.2em] text-lg md:text-2xl drop-shadow-md"></span>
-                             <span class="text-white/50 text-[0.5rem] md:text-[0.6rem] tracking-[0.3em] mt-2 uppercase"></span>
-                        </div>
-                        
-                        <!-- Elementos do Chip/Detalhes (Visual) -->
-                        <div class="absolute top-1/2 left-4 md:left-8 -translate-y-1/2 w-8 h-10 md:w-12 md:h-16 border border-white/10 bg-white/5 rounded backdrop-blur-sm z-10"></div>
-
-                        <!-- Efeito de brilho móvel -->
-                        <div class="glare"></div>
+                        </ul>
                     </div>
 
+                    <div class="flex items-end justify-between">
+                        <div>
+                            <h2 class="text-2xl md:text-4xl font-serif font-bold leading-none mb-1"></h2>
+                            <p class="text-[0.5rem] md:text-[0.6rem] opacity-70"></p>
+                        </div>
+                        
+                        <div class="text-right">
+                            <p class="font-serif font-bold text-sm md:text-lg text-navy-900"></p>
+                            <p class="text-[0.4rem] md:text-[0.5rem] tracking-[0.2em] uppercase text-navy-900"></p>
+                        </div>
+                    </div>
                 </div>
-                <div class="card-shadow"></div>
+
             </div>
+
+        </div>
+    </div>
+    <div class="card-shadow"></div>
+</div>
         </section>
 
         <!-- SEÇÃO 2: QUEM SOMOS -->

@@ -280,3 +280,38 @@ body {
     transform: translateY(0) scale(1);
     letter-spacing: normal; /* Ou algo levemente espaçado se preferir */
 }
+
+/* Adicione isso ao final do seu style.css ou ajuste as classes existentes */
+
+.preserve-3d {
+    transform-style: preserve-3d;
+}
+
+.backface-hidden {
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden; /* Safari */
+}
+
+.rotate-y-180 {
+    transform: rotateY(180deg);
+}
+
+/* Classe que será ativada via JS para virar o cartão */
+.is-flipped {
+    transform: rotateY(180deg);
+}
+
+/* Ajuste no card-face para garantir que não tenha cor de fundo sólida bloqueando o verso se não necessário */
+.card-face {
+    /* Mantém as propriedades antigas, mas garante backface hidden */
+    backface-visibility: hidden;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+/* O verso precisa começar virado */
+.card-back {
+    transform: rotateY(180deg);
+    background-color: #b08a4b; /* Fallback color gold */
+}
