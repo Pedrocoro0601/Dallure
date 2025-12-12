@@ -86,11 +86,11 @@
             <div class="card-face card-front absolute inset-0 w-full h-full overflow-hidden rounded-xl border border-white/10 backface-hidden">
                 
                 <div class="absolute inset-0 z-0 bg-black">
-                    <div class="w-full h-full bg-gradient-to-br from-gray-900 to-black opacity-80"></div>
-                    <img src="gif2.gif" alt="Texture" class="absolute inset-0 w-full h-full object-cover opacity-40 mix-blend-screen">
+                    <!-- Escurecimento removido para visibilidade do GIF -->
+                    <img src="gif2.gif" alt="Texture" class="absolute inset-0 w-full h-full object-cover opacity-100">
                 </div>
 
-                <div class="absolute inset-0 w-full h-full bg-gradient-to-br from-gray-800/20 via-transparent to-black/60 mix-blend-multiply pointer-events-none"></div>
+                <!-- Camada de multiply removida -->
                 <div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/stardust.png')] opacity-20 pointer-events-none"></div>
                 
                 <div class="absolute inset-2 md:inset-4 border border-gold-500/30 rounded-lg z-10 pointer-events-none flex flex-col items-center justify-center">
@@ -106,8 +106,10 @@
             <div class="card-face card-back absolute inset-0 w-full h-full overflow-hidden rounded-xl border border-gold-500/20 backface-hidden rotate-y-180 bg-gold-600">
                 
                 <div class="absolute inset-0 z-0">
-                    <div class="absolute inset-0 bg-gradient-to-br from-gold-600/90 to-navy-900/90 z-10"></div>
-                    <img src="gifverso.gif" alt="Texture" class="absolute inset-0 w-full h-full object-cover opacity-30 mix-blend-overlay z-0">
+                    <!-- Opacidade do gradiente reduzida drasticamente -->
+                    <div class="absolute inset-0 bg-gradient-to-br from-gold-600/10 to-navy-900/10 z-10"></div>
+                    <!-- Opacidade do GIF aumentada para 100% -->
+                    <img src="gifverso.gif" alt="Texture" class="absolute inset-0 w-full h-full object-cover opacity-100 z-0">
                 </div>
 
                 <div class="relative z-20 w-full h-full p-4 md:p-8 flex flex-col justify-between text-white">
